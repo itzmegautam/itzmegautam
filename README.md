@@ -1,6 +1,6 @@
 # 👋 Hi, I'm Gautam Kumar
 
-🎓 Final Year Civil Engineering Student at NIT Agartala
+🎓 Final Year Student at NIT Agartala
 
 📊 Aspiring Data Analyst passionate about transforming data into meaningful insights through dashboards, visualizations, and analytics.
 
